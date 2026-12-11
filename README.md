@@ -26,8 +26,8 @@ This repository contains my Week 2 manual testing project for the SauceDemo web 
 | File or Folder | Description |
 |---|---|
 | `Week2_Bug_Tracker.xlsx` | Bug reports, severity, priority, status, evidence references, and retest results |
-| `Week2_Regression_Checklist.docx` | Regression checklist and test execution summary |
-| `Evidence/` | Screenshots supporting reported bugs |
+| `Week2_Regression_Checklist.pdf` | Regression checklist and test execution summary |
+| `Evidence.zip` | Screenshots supporting reported bugs |
 
 ## Bugs Reported
 
